@@ -22,10 +22,10 @@
     <text x="0" y="0" class="hdr">CORE STATS</text>
     
     <text x="0" y="30" class="lbl">Contributions (this year)</text>
-    <text x="215" y="30" class="val" fill="#9ece6a" text-anchor="end">4,268</text>
+    <text x="215" y="30" class="val" fill="#9ece6a" text-anchor="end">4,276</text>
     
     <text x="0" y="56" class="lbl">└ private (this year)</text>
-    <text x="215" y="56" class="val" fill="#bf91f3" text-anchor="end">4,043</text>
+    <text x="215" y="56" class="val" fill="#bf91f3" text-anchor="end">4,051</text>
     
     <text x="0" y="82" class="lbl">Commits (this year)</text>
     <text x="215" y="82" class="val" fill="#9ece6a" text-anchor="end">124</text>
@@ -47,7 +47,7 @@
   <g transform="translate(470, 108)">
     <text x="0" y="0" class="hdr">ACTIVITY</text>
     <g transform="translate(0, 14)">
-      <text x="0" y="32" class="big">1🔥</text>
+      <text x="0" y="32" class="big">2🔥</text>
       <text x="0" y="50" class="biglbl">current day streak</text>
     </g>
     <g transform="translate(180, 14)">
